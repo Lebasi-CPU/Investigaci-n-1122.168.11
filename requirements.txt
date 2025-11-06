@@ -1,0 +1,5 @@
+flask==3.0.0
+python-gnupg==0.5.2
+cryptography==41.0.7
+aiohttp==3.9.1
+python-dotenv==1.0.0
